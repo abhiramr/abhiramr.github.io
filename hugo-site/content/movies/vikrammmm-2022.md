@@ -1,6 +1,6 @@
 ---
+date: 2022-06-07
 title: "Vikrammmm! (2022)"
-# date: FILL-IN
 slug: "vikrammmm-2022"
 tags:
   - "action"

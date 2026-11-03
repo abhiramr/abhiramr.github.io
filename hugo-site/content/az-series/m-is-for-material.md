@@ -1,6 +1,6 @@
 ---
+date: 2021-11-08
 title: "M is for Material"
-# date: FILL-IN
 slug: "m-is-for-material"
 tags:
   - "a-to-z"

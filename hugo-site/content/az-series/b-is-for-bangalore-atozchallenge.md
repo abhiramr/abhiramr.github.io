@@ -1,6 +1,6 @@
 ---
+date: 2018-04-02
 title: "B is for Bangalore [#AtoZChallenge]"
-# date: FILL-IN
 slug: "b-is-for-bangalore-atozchallenge"
 tags:
   - "bangalore"

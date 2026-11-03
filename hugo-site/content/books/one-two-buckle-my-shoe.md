@@ -1,6 +1,5 @@
 ---
 title: "One, Two, Buckle My Shoe"
-# date: FILL-IN
 slug: "one-two-buckle-my-shoe"
 tags:
   - "book-review"

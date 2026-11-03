@@ -1,6 +1,6 @@
 ---
+date: 2013-04-25
 title: "Why is reading so awesome?"
-# date: FILL-IN
 slug: "why-is-reading-so-awesome"
 tags:
   - "fiction"

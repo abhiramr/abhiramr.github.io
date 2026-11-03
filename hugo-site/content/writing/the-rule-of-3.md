@@ -1,6 +1,6 @@
 ---
+date: 2021-01-18
 title: "The Rule of 3"
-# date: FILL-IN
 slug: "the-rule-of-3"
 tags:
   - "reflections"

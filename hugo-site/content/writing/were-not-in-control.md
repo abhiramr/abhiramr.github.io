@@ -1,6 +1,6 @@
 ---
+date: 2021-06-28
 title: "We're not \"in control\""
-# date: FILL-IN
 slug: "were-not-in-control"
 tags:
   - "food"

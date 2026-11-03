@@ -1,6 +1,6 @@
 ---
+date: 2021-12-26
 title: "Minnal Murali (2021)"
-# date: FILL-IN
 slug: "minnal-murali"
 tags:
   - "malayalam"

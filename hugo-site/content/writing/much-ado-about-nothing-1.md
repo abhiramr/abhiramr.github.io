@@ -1,6 +1,6 @@
 ---
+date: 2021-01-20
 title: "Much ado about nothing -1"
-# date: FILL-IN
 slug: "much-ado-about-nothing-1"
 tags:
   - "fiction"

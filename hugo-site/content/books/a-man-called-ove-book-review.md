@@ -1,6 +1,5 @@
 ---
 title: "A Man Called Ove"
-# date: FILL-IN
 slug: "a-man-called-ove-book-review"
 tags:
   - "book-review"

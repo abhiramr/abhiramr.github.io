@@ -1,6 +1,6 @@
 ---
+date: 2021-12-27
 title: "The Impermanence of the Internet..?"
-# date: FILL-IN
 slug: "the-impermanence-of-the-internet"
 tags:
   - "internet"

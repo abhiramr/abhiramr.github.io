@@ -1,6 +1,6 @@
 ---
+date: 2022-05-16
 title: "Splash"
-# date: FILL-IN
 slug: "splash"
 tags:
   - "everyday-life"

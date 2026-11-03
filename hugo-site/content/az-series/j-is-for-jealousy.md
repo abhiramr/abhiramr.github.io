@@ -1,6 +1,6 @@
 ---
+date: 2019-04-17
 title: "J is for Jealousy [#AtoZChallenge]"
-# date: FILL-IN
 slug: "j-is-for-jealousy"
 tags:
   - "a-to-z"

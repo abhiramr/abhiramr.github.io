@@ -1,6 +1,5 @@
 ---
 title: "The Guernsey Literary and Potato Peel Pie Society"
-# date: FILL-IN
 slug: "the-guernsey-literary-and-potato-peel-pie-society"
 tags:
   - "book-review"

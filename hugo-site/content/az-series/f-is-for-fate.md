@@ -1,6 +1,6 @@
 ---
+date: 2018-04-06
 title: "F is for Fate [#AtoZChallenge]"
-# date: FILL-IN
 slug: "f-is-for-fate"
 tags:
   - "education"

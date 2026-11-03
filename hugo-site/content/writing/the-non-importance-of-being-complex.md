@@ -1,6 +1,6 @@
 ---
+date: 2022-07-03
 title: "The Non-Importance Of Being Complex"
-# date: FILL-IN
 slug: "the-non-importance-of-being-complex"
 tags:
   - "reading"

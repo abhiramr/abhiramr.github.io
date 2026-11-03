@@ -1,6 +1,5 @@
 ---
 title: "Guards! Guards! - A read in progess"
-# date: FILL-IN
 slug: "guards-guards-a-read-in-progess"
 tags:
   - "book-review"

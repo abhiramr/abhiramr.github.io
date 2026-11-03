@@ -1,6 +1,6 @@
 ---
+date: 2021-09-07
 title: "No one can write just one..word"
-# date: FILL-IN
 slug: "no-one-can-write-just-one-word"
 tags:
   - "india"

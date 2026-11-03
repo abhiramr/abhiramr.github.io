@@ -1,6 +1,6 @@
 ---
+date: 2019-08-09
 title: "A Wednesday Evening"
-# date: FILL-IN
 slug: "a-wednesday-evening"
 tags:
   - "nature"

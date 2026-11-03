@@ -1,6 +1,6 @@
 ---
+date: 2018-04-05
 title: "E is for Exam [#AtoZChallenge]"
-# date: FILL-IN
 slug: "e-is-for-exam"
 tags:
   - "bangalore"

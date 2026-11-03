@@ -1,6 +1,6 @@
 ---
+date: 2021-06-29
 title: "The butler did it."
-# date: FILL-IN
 slug: "the-butler-did-it"
 tags:
   - "reflections"

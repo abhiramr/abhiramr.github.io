@@ -1,6 +1,5 @@
 ---
 title: "The Agatha Christie Checklist"
-# date: FILL-IN
 slug: "the-agatha-christie-checklist"
 tags:
   - "agatha-christie"

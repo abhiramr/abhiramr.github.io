@@ -1,6 +1,6 @@
 ---
+date: 2018-04-09
 title: "H is for History [#AtoZChallenge]"
-# date: FILL-IN
 slug: "h-is-for-history-atozchallenge"
 tags:
   - "a-to-z"

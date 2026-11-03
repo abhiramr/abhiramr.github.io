@@ -1,6 +1,5 @@
 ---
 title: "Nineteen Eighty-Four"
-# date: FILL-IN
 slug: "nineteen-eighty-four"
 tags:
   - "book-review"

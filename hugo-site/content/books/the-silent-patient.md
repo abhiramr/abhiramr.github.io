@@ -1,6 +1,5 @@
 ---
 title: "The Silent Patient"
-# date: FILL-IN
 slug: "the-silent-patient"
 tags:
   - "book-review"

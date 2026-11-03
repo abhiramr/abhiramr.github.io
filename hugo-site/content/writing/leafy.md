@@ -1,6 +1,6 @@
 ---
+date: 2017-07-20
 title: "Leafy"
-# date: FILL-IN
 slug: "leafy"
 tags:
   - "nature"

@@ -1,6 +1,6 @@
 ---
+date: 2018-04-01
 title: "A is for Adieu [#AtoZChallenge]"
-# date: FILL-IN
 slug: "a-is-for-adieu-atozchallenge"
 tags:
   - "a-to-z"

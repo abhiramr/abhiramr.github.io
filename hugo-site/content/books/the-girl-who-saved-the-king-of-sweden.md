@@ -1,6 +1,5 @@
 ---
 title: "The Girl Who Saved The King of Sweden"
-# date: FILL-IN
 slug: "the-girl-who-saved-the-king-of-sweden"
 tags:
   - "book-review"

@@ -1,6 +1,6 @@
 ---
+date: 2023-04-13
 title: "\"Reduce the scope, but stick to the schedule\""
-# date: FILL-IN
 slug: "reduce-the-scope-but-stick-to-the-schedule"
 tags:
   - "fiction"

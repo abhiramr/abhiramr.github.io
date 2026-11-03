@@ -1,6 +1,5 @@
 ---
 title: "Sky Album"
-# date: FILL-IN
 slug: "sky-album"
 tags:
   - "book-review"

@@ -1,6 +1,6 @@
 ---
+date: 2018-04-03
 title: "C is for Chamathu* [#AtoZChallenge]"
-# date: FILL-IN
 slug: "c-is-for-chamathu-atozchallenge"
 tags:
   - "a-to-z"

@@ -1,164 +1,621 @@
 /* ============================================================
-   Typography
+   Editorial / literary theme
+   Display: Fraunces (serif) · Body: Newsreader (serif) · Mono: JetBrains
+   Palette: warm cream paper, ink text, a single claret accent
    ============================================================ */
+
+:root {
+    --theme: #faf7f0;         /* cream paper */
+    --entry: #faf7f0;
+    --primary: #211c16;       /* ink */
+    --secondary: #6f6558;     /* warm grey */
+    --tertiary: #ece5d7;      /* soft warm fill */
+    --content: #2c261e;
+    --border: #e4ddcd;        /* warm hairline */
+    --code-bg: #f1ebdd;
+    --code-block-bg: #211c16;
+    --accent: #9a3b2e;        /* claret */
+    --accent-soft: #f0e3dc;
+}
+
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 17px;
-    line-height: 1.7;
+    font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.72;
+    color: var(--content);
+    background: var(--theme);
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4,
+.logo a,
+.post-title,
+.entry-header h2,
+.page-header h1,
+.first-entry .entry-header h1,
+.post-content h2,
+.post-content h3,
+.home-section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-optical-sizing: auto;
 }
 
 code, pre, kbd {
     font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
-    font-size: 0.88em;
-}
-
-/* ============================================================
-   Color tweaks — warmer, less stark
-   ============================================================ */
-:root {
-    --theme: #fff;
-    --entry: #fff;
-    --primary: #111;
-    --secondary: #777;
-    --tertiary: #e8e8e8;
-    --content: #222;
-    --border: #ebebeb;
-    --code-bg: #f7f7f5;
-    --code-block-bg: #1c1d21;
-    --accent: #2563eb;        /* blue accent for links */
-}
-
-.list {
-    background: var(--theme);
+    font-size: 0.82em;
 }
 
 .main {
-    max-width: calc(760px + var(--gap) * 2);
+    max-width: calc(720px + var(--gap) * 2);
 }
 
 /* ============================================================
-   Post list — flat, no card boxes
-   ============================================================ */
-.post-entry {
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid var(--border);
-    border-radius: 0;
-    padding: 20px 0;
-    margin-bottom: 0;
-    transition: none;
-}
-
-.post-entry:first-child {
-    border-top: 1px solid var(--border);
-}
-
-.post-entry:active {
-    transform: none;
-}
-
-.entry-header h2 {
-    font-size: 17px;
-    font-weight: 600;
-    line-height: 1.4;
-}
-
-.entry-content {
-    font-size: 14px;
-    margin: 4px 0 0;
-    -webkit-line-clamp: 2;
-    color: var(--secondary);
-}
-
-.entry-footer {
-    font-size: 12px;
-    margin-top: 4px;
-}
-
-/* ============================================================
-   Home info — cleaner hero
-   ============================================================ */
-.first-entry.home-info {
-    min-height: unset;
-    max-width: 720px;
-    padding: 24px 0 24px 30px;
-    margin: clamp(72px, 12vh, 128px) 0 0;
-    border-left: 3px solid var(--accent);
-}
-
-.first-entry .entry-header h1 {
-    font-size: clamp(36px, 5vw, 48px);
-    font-weight: 700;
-    letter-spacing: -1.5px;
-    line-height: 1.08;
-}
-
-.first-entry .entry-content {
-    max-width: 680px;
-    font-size: 18px;
-    color: var(--secondary);
-    margin: 18px 0 0;
-    line-height: 1.65;
-}
-
-.first-entry .entry-footer {
-    margin-top: 24px;
-    font-size: 14px;
-}
-
-.home-info .social-icons {
-    display: flex;
-    gap: 10px;
-}
-
-.home-info .social-icons a {
-    width: 42px;
-    height: 42px;
-    padding: 9px;
-    border: 1px solid var(--border);
-    border-radius: 50%;
-    color: var(--primary);
-    transition: border-color 0.15s, color 0.15s, transform 0.15s;
-}
-
-.home-info .social-icons a:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-    transform: translateY(-2px);
-}
-
-.home-info .social-icons a svg {
-    width: 22px;
-    height: 22px;
-}
-
-/* ============================================================
-   Nav / header
+   Header / nav
    ============================================================ */
 .logo a {
-    font-size: 18px;
-    font-weight: 700;
+    font-size: 22px;
+    font-weight: 600;
     letter-spacing: -0.2px;
+    color: var(--primary);
+}
+
+.nav {
+    position: relative;
+    max-width: calc(720px + var(--gap) * 2);
 }
 
 #menu a {
-    font-size: 14px;
-    font-weight: 500;
+    font-size: 15px;
+    font-weight: 400;
     color: var(--secondary);
     transition: color 0.15s;
 }
 
 #menu a:hover,
 #menu .active {
+    color: var(--accent);
+}
+
+#menu .active {
+    border-bottom: none;
+    font-weight: 500;
+}
+
+/* ============================================================
+   Home — editorial hero
+   ============================================================ */
+.first-entry.home-info {
+    min-height: unset;
+    max-width: 680px;
+    padding: 0;
+    margin: clamp(56px, 10vh, 104px) 0 0;
+    border-left: none;
+}
+
+.first-entry .entry-header h1 {
+    font-size: clamp(42px, 6vw, 62px);
+    font-weight: 500;
+    letter-spacing: -0.5px;
+    line-height: 1.04;
     color: var(--primary);
 }
 
-.nav {
-    position: relative;
-    max-width: calc(760px + var(--gap) * 2);
+.first-entry .entry-content {
+    max-width: 640px;
+    font-size: 20px;
+    color: var(--content);
+    margin: 22px 0 0;
+    line-height: 1.6;
 }
 
+.first-entry .entry-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.first-entry .entry-footer { margin-top: 28px; }
+
+.home-info .social-icons { display: flex; gap: 10px; }
+
+.home-info .social-icons a {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--primary);
+    transition: border-color 0.15s, color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.home-info .social-icons a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-2px);
+}
+
+.home-info .social-icons a svg { width: 22px; height: 22px; }
+
+/* ============================================================
+   Home — section blocks (featured books, latest writing)
+   ============================================================ */
+.home-section { margin: clamp(56px, 9vh, 96px) 0 0; }
+
+.home-section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 26px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.home-section-head h2 {
+    font-size: 27px;
+    font-weight: 500;
+    letter-spacing: -0.2px;
+    margin: 0;
+    color: var(--primary);
+}
+
+.home-section-head a {
+    font-size: 15px;
+    color: var(--secondary);
+    white-space: nowrap;
+}
+
+.home-section-head a:hover { color: var(--accent); }
+
+/* Book cover shelf */
+.shelf {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 26px 20px;
+}
+
+.shelf-item { display: flex; flex-direction: column; gap: 9px; }
+
+.shelf-cover {
+    aspect-ratio: 2 / 3;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--tertiary);
+    box-shadow: 0 8px 22px rgb(33 28 22 / 16%);
+    transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.shelf-item:hover .shelf-cover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgb(33 28 22 / 22%);
+}
+
+.shelf-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Fallback "spine" when a review has no cover image */
+.shelf-cover.blank {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    border: 1px solid var(--border);
+    box-shadow: none;
+}
+
+.shelf-cover.blank span {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    text-align: center;
+    color: var(--secondary);
+    line-height: 1.3;
+}
+
+.shelf-title {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--primary);
+}
+
+/* Compact writing list on the home page */
+.home-list { display: flex; flex-direction: column; }
+
+.home-list a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--primary);
+}
+
+.home-list a:hover .home-list-title { color: var(--accent); }
+
+.home-list-title {
+    font-size: 19px;
+    transition: color 0.15s;
+    min-width: 0;
+}
+
+.home-list-date {
+    font-size: 14px;
+    color: var(--secondary);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================
+   Section list pages (/writing/, /books/, ...)
+   ============================================================ */
+.page-header h1 {
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -0.3px;
+    color: var(--primary);
+}
+
+.page-header .post-description {
+    font-size: 18px;
+    color: var(--secondary);
+    margin-top: 6px;
+}
+
+.post-entry {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+    padding: 22px 0;
+    margin-bottom: 0;
+    transition: none;
+}
+
+.post-entry:first-child { border-top: 1px solid var(--border); }
+.post-entry:active { transform: none; }
+
+.entry-header h2 {
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--primary);
+}
+
+.post-entry:hover .entry-header h2 { color: var(--accent); }
+
+.entry-content {
+    font-size: 16px;
+    margin: 6px 0 0;
+    -webkit-line-clamp: 2;
+    color: var(--secondary);
+    line-height: 1.55;
+}
+
+.entry-footer { font-size: 13px; margin-top: 8px; color: var(--secondary); }
+
+/* ============================================================
+   Books section — cover grid (layouts/books/list.html)
+   ============================================================ */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 30px 22px;
+    margin-top: 32px;
+}
+
+.books-grid .shelf-title { font-size: 16px; }
+.books-grid .shelf-author { font-size: 13px; color: var(--secondary); margin-top: 1px; }
+
+/* ============================================================
+   About page — career timeline
+   ============================================================ */
+.about-intro {
+    font-size: 21px;
+    line-height: 1.6;
+    color: var(--content);
+    max-width: 640px;
+    margin: 8px 0 48px;
+}
+
+.timeline {
+    position: relative;
+    margin: 0 0 32px;
+    padding-left: 28px;
+    border-left: 2px solid var(--border);
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 44px;
+}
+
+.timeline-item:last-child { padding-bottom: 0; }
+
+.timeline-marker {
+    position: absolute;
+    left: -34px;
+    top: 6px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--theme);
+    border: 2px solid var(--accent);
+}
+
+.timeline-body h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: var(--primary);
+}
+
+.timeline-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    margin: 0 0 12px;
+}
+
+.timeline-body p:not(.timeline-meta) {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--content);
+    max-width: 620px;
+    margin: 0 0 14px;
+}
+
+.timeline-body p:last-child { margin-bottom: 0; }
+
+/* Sub-timeline — a company's internal progression, nested under its entry */
+.subtimeline {
+    position: relative;
+    margin: 22px 0 6px;
+    padding-left: 22px;
+    border-left: 1.5px solid var(--border);
+}
+
+.subtimeline-item { position: relative; padding-bottom: 22px; }
+.subtimeline-item:last-child { padding-bottom: 0; }
+
+.subtimeline-marker {
+    position: absolute;
+    left: -27px;
+    top: 5px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--theme);
+    border: 1.5px solid var(--secondary);
+}
+
+.subtimeline-marker.current {
+    background: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.subtimeline-body h4 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: var(--primary);
+}
+
+.subtimeline-item:last-child .subtimeline-body h4 { color: var(--accent); }
+
+.subtimeline-body p {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--secondary);
+    max-width: 580px;
+    margin: 0;
+}
+
+/* Tech-stack chips — quiet, reference-only, no color coding */
+.stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.stack-chip {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--secondary);
+    background: var(--tertiary);
+    border-radius: 4px;
+    padding: 2px 8px;
+}
+
+.subtimeline-body .stack { margin-top: 8px; }
+.subtimeline-body .stack-chip { font-size: 11px; padding: 1px 7px; }
+
+@media screen and (max-width: 768px) {
+    .about-intro { font-size: 19px; }
+    .timeline { padding-left: 22px; }
+    .timeline-marker { left: -28px; }
+    .timeline-body h3 { font-size: 20px; }
+    .subtimeline { padding-left: 18px; margin-top: 18px; }
+    .subtimeline-marker { left: -23px; }
+}
+
+/* Publications — a quiet list, same voice as the timeline */
+.pubs {
+    margin-top: 48px;
+    padding-top: 36px;
+    border-top: 1px solid var(--border);
+}
+
+.pubs h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 18px;
+    color: var(--primary);
+}
+
+.pubs-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pubs-list li {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.pubs-list li:first-child { padding-top: 0; }
+.pubs-list li:last-child { border-bottom: none; padding-bottom: 0; }
+
+.pubs-list a {
+    display: block;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--primary);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--border);
+}
+
+.pubs-list a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+.pubs-meta {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12.5px;
+    color: var(--secondary);
+    margin-top: 5px;
+}
+
+/* ============================================================
+   Post (single) — reading experience
+   ============================================================ */
+.post-title {
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -0.4px;
+    line-height: 1.12;
+    color: var(--primary);
+}
+
+.post-content { font-size: 19px; line-height: 1.8; color: var(--content); }
+
+.post-content h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 42px 0 16px;
+    letter-spacing: -0.2px;
+}
+
+.post-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 32px 0 12px;
+}
+
+.post-content p { margin-bottom: 22px; }
+
+.post-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.post-content a:hover { text-decoration-thickness: 2px; }
+
+.post-content code {
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.post-content pre code { background: transparent; padding: 0; }
+
+.post-content img[alt$="book cover"] {
+    width: auto;
+    max-width: min(100%, 320px);
+    max-height: 500px;
+    margin: 28px auto;
+    border-radius: 5px;
+    box-shadow: 0 12px 30px rgb(33 28 22 / 20%);
+}
+
+.post-content blockquote {
+    border-left: 3px solid var(--accent);
+    padding-left: 18px;
+    color: var(--secondary);
+    font-style: italic;
+    margin: 26px 0;
+}
+
+/* ============================================================
+   Tags — hue per-tag via JS (extend_footer.html)
+   ============================================================ */
+.post-tags { gap: 6px; }
+
+.post-tags a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    padding: 3px 9px 3px 7px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--secondary);
+    line-height: 1.6;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.post-tags a::before {
+    content: '';
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: hsl(var(--tag-h, 20), 55%, 45%);
+}
+
+.post-tags a:hover {
+    border-color: hsl(var(--tag-h, 20), 45%, 70%);
+    background: hsl(var(--tag-h, 20), 50%, 95%);
+    color: hsl(var(--tag-h, 20), 50%, 32%);
+}
+
+.terms-tags a {
+    background: hsl(var(--tag-h, 20), 50%, 93%);
+    color: hsl(var(--tag-h, 20), 50%, 32%);
+    border-radius: 5px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 400;
+    font-size: 13px;
+    transition: background 0.15s, color 0.15s;
+}
+
+.terms-tags a:active,
+.terms-tags a:hover {
+    background: hsl(var(--tag-h, 20), 50%, 87%);
+    color: hsl(var(--tag-h, 20), 52%, 24%);
+    transform: none;
+}
+
+/* ============================================================
+   Mobile dropdown menu (enhanced in extend_footer.html)
+   ============================================================ */
 .menu-toggle {
     display: none;
     width: 40px;
@@ -171,22 +628,6 @@ code, pre, kbd {
     margin: auto var(--gap) auto 0;
 }
 
-@media screen and (max-width: 768px) {
-    .first-entry.home-info {
-        padding: 18px 0 18px 20px;
-        margin-top: 48px;
-    }
-
-    .first-entry .entry-header h1 {
-        font-size: 34px;
-        letter-spacing: -1px;
-    }
-
-    .first-entry .entry-content {
-        font-size: 16px;
-    }
-}
-
 .menu-toggle span {
     display: block;
     width: 24px;
@@ -197,9 +638,7 @@ code, pre, kbd {
     transition: transform 0.18s, opacity 0.18s;
 }
 
-.menu-enhanced .menu-toggle {
-    display: block;
-}
+.menu-enhanced .menu-toggle { display: block; }
 
 .menu-enhanced #menu {
     display: none;
@@ -207,207 +646,50 @@ code, pre, kbd {
     z-index: 10;
     top: calc(100% + 8px);
     right: 0;
-    min-width: 180px;
+    min-width: 190px;
     margin: 0;
-    padding: 6px;
+    padding: 8px;
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 10px;
     background: var(--theme);
-    box-shadow: 0 12px 30px rgb(0 0 0 / 10%);
-    line-height: 1.35;
+    box-shadow: 0 14px 34px rgb(33 28 22 / 14%);
+    line-height: 1.4;
 }
 
-.menu-enhanced #menu.is-open {
-    display: block;
-}
-
-.menu-enhanced #menu li + li {
-    margin-inline-start: 0;
-}
+.menu-enhanced #menu.is-open { display: block; }
+.menu-enhanced #menu li + li { margin-inline-start: 0; }
 
 .menu-enhanced #menu a {
     display: block;
-    padding: 7px 10px;
-    border-radius: 5px;
+    padding: 8px 11px;
+    border-radius: 6px;
     white-space: nowrap;
 }
 
 .menu-enhanced #menu a:hover,
-.menu-enhanced #menu a:focus-visible {
-    background: var(--tertiary);
-}
+.menu-enhanced #menu a:focus-visible { background: var(--tertiary); }
 
-.menu-toggle.is-open span:nth-child(1) {
-    transform: translateY(6px) rotate(45deg);
-}
-
-.menu-toggle.is-open span:nth-child(2) {
-    opacity: 0;
-}
-
-.menu-toggle.is-open span:nth-child(3) {
-    transform: translateY(-6px) rotate(-45deg);
-}
-
-#menu .active {
-    border-bottom: none;
-    font-weight: 600;
-}
-
-/* ============================================================
-   Post (single) — better reading experience
-   ============================================================ */
-.post-title {
-    font-size: 32px;
-    font-weight: 700;
-    letter-spacing: -0.3px;
-    line-height: 1.25;
-}
-
-.post-content {
-    font-size: 17px;
-    line-height: 1.8;
-}
-
-.post-content h2 {
-    font-size: 22px;
-    font-weight: 700;
-    margin: 36px 0 16px;
-    letter-spacing: -0.2px;
-}
-
-.post-content h3 {
-    font-size: 18px;
-    font-weight: 600;
-    margin: 28px 0 12px;
-}
-
-.post-content p {
-    margin-bottom: 20px;
-}
-
-.post-content a {
-    color: var(--accent);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 2px;
-}
-
-.post-content a:hover {
-    text-decoration-thickness: 2px;
-}
-
-.post-content code {
-    background: var(--code-bg);
-    padding: 2px 6px;
-    border-radius: 4px;
-}
-
-.post-content pre code {
-    background: transparent;
-    padding: 0;
-}
-
-.post-content img[alt$="book cover"] {
-    width: auto;
-    max-width: min(100%, 340px);
-    max-height: 520px;
-    margin: 28px auto;
-    border-radius: 6px;
-    box-shadow: 0 10px 28px rgb(0 0 0 / 10%);
-}
-
-.post-content blockquote {
-    border-left: 3px solid var(--tertiary);
-    padding-left: 16px;
-    color: var(--secondary);
-    font-style: italic;
-    margin: 24px 0;
-}
-
-/* ============================================================
-   Tags — hue per-tag via JS (extend_footer.html)
-   Post-page tags: color dot + neutral text  (Linear/Notion style)
-   Tag cloud (/tags/): Radix-style soft tint badge
-   ============================================================ */
-
-/* ---- Post-page tag strip ---------------------------------- */
-.post-tags {
-    gap: 6px;
-}
-
-.post-tags a {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.01em;
-    padding: 3px 9px 3px 7px;
-    border-radius: 5px;
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--secondary);
-    line-height: 1.6;
-    transition: border-color 0.15s, color 0.15s, background 0.15s;
-}
-
-/* Color dot before each tag */
-.post-tags a::before {
-    content: '';
-    flex-shrink: 0;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: hsl(var(--tag-h, 220), 65%, 50%);
-}
-
-.post-tags a:hover {
-    border-color: hsl(var(--tag-h, 220), 45%, 75%);
-    background: hsl(var(--tag-h, 220), 60%, 96%);
-    color: hsl(var(--tag-h, 220), 55%, 30%);
-}
-
-/* ---- Tag cloud (/tags/ page) ------------------------------ */
-.terms-tags a {
-    /* Radix step-3/step-11 pairing: very light tint bg, dark text */
-    background: hsl(var(--tag-h, 220), 58%, 94%);
-    color:      hsl(var(--tag-h, 220), 55%, 32%);
-    border-radius: 5px;
-    font-weight: 500;
-    font-size: 13px;
-    transition: background 0.15s, color 0.15s;
-}
-
-.terms-tags a:active,
-.terms-tags a:hover {
-    background: hsl(var(--tag-h, 220), 58%, 88%);
-    color:      hsl(var(--tag-h, 220), 60%, 24%);
-    transform: none;
-}
-
-/* ============================================================
-   Section list pages (e.g. /blog/, /writing/)
-   ============================================================ */
-.page-header h1 {
-    font-size: 24px;
-    font-weight: 700;
-}
+.menu-toggle.is-open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-toggle.is-open span:nth-child(2) { opacity: 0; }
+.menu-toggle.is-open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
 /* ============================================================
    Footer
    ============================================================ */
-.footer {
-    font-size: 13px;
-    color: var(--secondary);
-}
+.footer { font-size: 14px; color: var(--secondary); }
+.footer a { border-bottom: none; color: var(--secondary); }
+.footer a:hover { color: var(--accent); border-bottom: none; }
 
-.footer a {
-    border-bottom: none;
-    color: var(--secondary);
-}
-
-.footer a:hover {
-    color: var(--primary);
-    border-bottom: none;
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media screen and (max-width: 768px) {
+    body { font-size: 18px; }
+    .first-entry.home-info { margin-top: 40px; }
+    .first-entry .entry-header h1 { font-size: 40px; letter-spacing: -0.3px; }
+    .first-entry .entry-content { font-size: 18px; }
+    .post-title { font-size: 32px; }
+    .page-header h1 { font-size: 32px; }
+    .shelf { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 20px 16px; }
+    .books-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 24px 16px; }
 }

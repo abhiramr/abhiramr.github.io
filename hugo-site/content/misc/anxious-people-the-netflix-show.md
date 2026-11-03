@@ -1,6 +1,6 @@
 ---
+date: 2021-12-29
 title: "Anxious People - The Netflix Show"
-# date: FILL-IN
 slug: "anxious-people-the-netflix-show"
 tags:
   - "movies"

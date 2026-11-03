@@ -5,14 +5,16 @@ enableRobotsTXT = true
 buildDrafts = false
 languageCode = "en-us"
 
-mainSections = ["blog"]
+# Tech posts live on everythingpython.in now; "blog" is kept but hidden
+# (reachable by direct URL, off the homepage and nav).
+mainSections = ["books", "writing", "az-series", "movies", "misc"]
 
 [pagination]
   pagerSize = 20
 
 [params]
   author = "Abhiram R"
-  description = "Software architect building engineering systems, telemetry, and production-grade GenAI integrations for O9 Solutions' supply chain platform."
+  description = "15 years of technical experience across applications, data and ML engineering pipelines, production GenAI platform development, and observability platforms — now building engineering and agentic AI solutions for the Cybersecurity team."
   defaultTheme = "light"
   disableThemeToggle = true
   homeLatestCount = 4
@@ -25,8 +27,8 @@ mainSections = ["blog"]
   googleAnalytics = "G-NK6FWGKQPH"
 
 [params.homeInfoParams]
-  Title = "Hi. I'm Abhiram"
-  Content = "I’m a software architect building engineering systems, telemetry, and production-grade GenAI integrations for O9 Solutions' supply chain platform.\n\nI write about the things that hold my attention, from engineering and GenAI to short stories and small day-to-day happenings.\n\nI also run one of Bangalore's longest running bookclubs, [Broke Bibliophiles Bangalore](https://brokebibliophilesbangalore.substack.com)."
+  Title = "Hi, I’m Abhiram"
+  Content = "I have 15 years of technical experience working on applications, data and ML engineering pipelines, production GenAI platform development, and observability platforms — and now I'm working on engineering and agentic AI solutions for the Cybersecurity team. More on that path [here](/about/). My technical writing lives over at [everythingpython.in](https://everythingpython.in/blog).\n\nThis corner is quieter: books I’ve read, short stories, and small day-to-day happenings. I also run one of Bangalore’s longest-running bookclubs, [Broke Bibliophiles Bangalore](https://brokebibliophilesbangalore.substack.com)."
 
 [[params.socialIcons]]
   name = "email"
@@ -46,21 +48,41 @@ mainSections = ["blog"]
 
 [menu]
   [[menu.main]]
-    name = "Technical Blogs"
-    url = "https://everythingpython.in/blog"
+    name = "About"
+    url = "/about/"
+    weight = 0
+  [[menu.main]]
+    name = "Books"
+    url = "/books/"
     weight = 1
   [[menu.main]]
     name = "Writing"
     url = "/writing/"
     weight = 2
   [[menu.main]]
-    name = "Books"
-    url = "/books/"
+    name = "Archived Diary"
+    url = "/archived-diary/"
     weight = 3
+  [[menu.main]]
+    name = "A–Z Series"
+    url = "/az-series/"
+    weight = 4
+  [[menu.main]]
+    name = "Movies"
+    url = "/movies/"
+    weight = 5
+  [[menu.main]]
+    name = "Misc"
+    url = "/misc/"
+    weight = 6
+  [[menu.main]]
+    name = "Technical ↗"
+    url = "https://everythingpython.in/blog"
+    weight = 8
   [[menu.main]]
     name = "Tags"
     url = "/tags/"
-    weight = 4
+    weight = 9
 
 [taxonomies]
   tag = "tags"

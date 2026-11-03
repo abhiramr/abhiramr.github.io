@@ -1,6 +1,6 @@
 ---
+date: 2019-07-22
 title: "Leisure - Subbu One-Offs #1"
-# date: FILL-IN
 slug: "leisure-subbuoneoffs-1"
 tags:
   - "education"

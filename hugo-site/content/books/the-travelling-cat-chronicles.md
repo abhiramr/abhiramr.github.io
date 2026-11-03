@@ -1,6 +1,5 @@
 ---
 title: "The Travelling Cat Chronicles"
-# date: FILL-IN
 slug: "the-travelling-cat-chronicles"
 tags:
   - "book-review"

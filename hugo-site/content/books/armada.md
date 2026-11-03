@@ -1,6 +1,5 @@
 ---
 title: "Armada"
-# date: FILL-IN
 slug: "armada"
 tags:
   - "book-review"

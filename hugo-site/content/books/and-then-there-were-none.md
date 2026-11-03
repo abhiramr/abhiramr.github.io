@@ -1,6 +1,5 @@
 ---
 title: "And Then There Were None"
-# date: FILL-IN
 slug: "and-then-there-were-none"
 tags:
   - "agatha-christie"

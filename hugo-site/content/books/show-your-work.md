@@ -1,6 +1,5 @@
 ---
 title: "Show your Work!"
-# date: FILL-IN
 slug: "show-your-work"
 tags:
   - "book-review"

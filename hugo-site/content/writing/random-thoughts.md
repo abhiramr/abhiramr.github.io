@@ -1,6 +1,6 @@
 ---
+date: 2021-06-25
 title: "Random thoughts"
-# date: FILL-IN
 slug: "random-thoughts"
 tags:
   - "misc"

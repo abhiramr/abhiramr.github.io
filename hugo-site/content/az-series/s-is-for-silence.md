@@ -1,6 +1,6 @@
 ---
+date: 2021-12-10
 title: "S is for Silence"
-# date: FILL-IN
 slug: "s-is-for-silence"
 tags:
   - "a-to-z"

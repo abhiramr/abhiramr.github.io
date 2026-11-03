@@ -1,6 +1,6 @@
 ---
+date: 2018-04-07
 title: "G is for Googly [#AtoZChallenge]"
-# date: FILL-IN
 slug: "g-is-for-googly-atozchallenge"
 tags:
   - "everyday-life"

@@ -1,6 +1,6 @@
 ---
+date: 2021-12-25
 title: "I just want to blog/write on the Internet. What platform should I use?"
-# date: FILL-IN
 slug: "i-just-want-to-write-on-the-internet-what-should-i-use"
 tags:
   - "internet"

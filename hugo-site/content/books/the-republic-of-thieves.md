@@ -1,6 +1,5 @@
 ---
 title: "The Republic of Thieves"
-# date: FILL-IN
 slug: "the-republic-of-thieves"
 tags:
   - "book-review"

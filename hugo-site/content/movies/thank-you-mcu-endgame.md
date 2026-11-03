@@ -1,6 +1,6 @@
 ---
+date: 2019-04-28
 title: "Thank you MCU :) Endgame."
-# date: FILL-IN
 slug: "thank-you-mcu-endgame"
 tags:
   - "marvel"

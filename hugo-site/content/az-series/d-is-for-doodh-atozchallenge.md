@@ -1,6 +1,6 @@
 ---
+date: 2018-04-04
 title: "D is for Doodh* [#AtoZChallenge]"
-# date: FILL-IN
 slug: "d-is-for-doodh-atozchallenge"
 tags:
   - "a-to-z"

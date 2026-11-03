@@ -1,0 +1,7 @@
+{{- /* Returns the first <img> src found in a book review's content, or "" */ -}}
+{{- $src := "" -}}
+{{- $m := findRESubmatch `<img[^>]+src="([^"]+)"` .Content 1 -}}
+{{- with $m -}}
+  {{- $src = index (index . 0) 1 -}}
+{{- end -}}
+{{- return $src -}}

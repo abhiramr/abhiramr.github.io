@@ -1,6 +1,6 @@
 ---
+date: 2019-05-24
 title: "On Cockroaches"
-# date: FILL-IN
 slug: "on-cockroaches"
 tags:
   - "misc"

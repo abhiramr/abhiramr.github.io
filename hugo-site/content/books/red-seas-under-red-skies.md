@@ -1,6 +1,5 @@
 ---
 title: "Red Seas under Red Skies"
-# date: FILL-IN
 slug: "red-seas-under-red-skies"
 tags:
   - "book-review"

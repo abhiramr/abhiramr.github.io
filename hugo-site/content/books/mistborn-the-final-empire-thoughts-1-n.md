@@ -1,6 +1,5 @@
 ---
 title: "Mistborn — The Final Empire — Thoughts (1/n)"
-# date: FILL-IN
 slug: "mistborn-the-final-empire-thoughts-1-n"
 tags:
   - "book-review"

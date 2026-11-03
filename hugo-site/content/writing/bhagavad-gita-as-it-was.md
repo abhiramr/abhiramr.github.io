@@ -1,6 +1,6 @@
 ---
+date: 2020-12-29
 title: "Bhagavad Gita ...As it was"
-# date: FILL-IN
 slug: "bhagavad-gita-as-it-was"
 tags:
   - "book-club"

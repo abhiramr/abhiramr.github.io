@@ -1,6 +1,5 @@
 ---
 title: "The Lies of Locke Lamora"
-# date: FILL-IN
 slug: "the-lies-of-locke-lamora"
 tags:
   - "book-review"

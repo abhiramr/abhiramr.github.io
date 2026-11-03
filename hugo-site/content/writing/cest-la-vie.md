@@ -1,6 +1,6 @@
 ---
+date: 2018-11-07
 title: "C'est La Vie"
-# date: FILL-IN
 slug: "cest-la-vie"
 tags:
   - "misc"

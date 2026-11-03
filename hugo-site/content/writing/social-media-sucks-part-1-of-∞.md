@@ -1,6 +1,6 @@
 ---
+date: 2021-12-26
 title: "Social Media Sucks - Part 1 of ∞"
-# date: FILL-IN
 slug: "social-media-sucks-part-1-of-∞"
 tags:
   - "education"

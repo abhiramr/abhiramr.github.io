@@ -1,6 +1,6 @@
 ---
+date: 2018-11-26
 title: "Unbreakable"
-# date: FILL-IN
 slug: "unbreakable"
 tags:
   - "horror"

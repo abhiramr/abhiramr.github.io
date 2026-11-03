@@ -1,6 +1,5 @@
 ---
 title: "Anxious People"
-# date: FILL-IN
 slug: "anxious-people"
 tags:
   - "book-review"

@@ -1,6 +1,5 @@
 ---
 title: "The Emperor's Soul"
-# date: FILL-IN
 slug: "the-emperors-soul"
 tags:
   - "book-review"

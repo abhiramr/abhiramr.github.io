@@ -1,6 +1,6 @@
 ---
+date: 2021-06-27
 title: "Bildungsroman"
-# date: FILL-IN
 slug: "bildungsroman"
 tags:
   - "book-review"

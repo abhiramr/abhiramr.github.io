@@ -1,6 +1,6 @@
 ---
+date: 2018-12-03
 title: "I is for Ignored [#AtoZChallenge]"
-# date: FILL-IN
 slug: "i-for-ignored"
 tags:
   - "a-to-z"

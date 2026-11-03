@@ -1,6 +1,5 @@
 ---
 title: "Six of Crows"
-# date: FILL-IN
 slug: "six-of-crows"
 tags:
   - "book-review"

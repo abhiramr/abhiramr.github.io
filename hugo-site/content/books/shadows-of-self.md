@@ -1,6 +1,5 @@
 ---
 title: "Shadows of Self"
-# date: FILL-IN
 slug: "shadows-of-self"
 tags:
   - "book-review"

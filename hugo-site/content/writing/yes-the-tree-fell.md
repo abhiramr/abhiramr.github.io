@@ -1,6 +1,6 @@
 ---
+date: 2021-01-19
 title: "Yes, the tree fell."
-# date: FILL-IN
 slug: "yes-the-tree-fell"
 tags:
   - "nature"

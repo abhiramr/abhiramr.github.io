@@ -1,6 +1,5 @@
 ---
 title: "The Brandon Sanderson Checklist"
-# date: FILL-IN
 slug: "the-brandon-sanderson-checklist"
 tags:
   - "book-review"

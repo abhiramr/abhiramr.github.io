@@ -1,6 +1,6 @@
 ---
+date: 2019-04-23
 title: "Writer's Fatigue"
-# date: FILL-IN
 slug: "writers-fatigue"
 tags:
   - "internet"

@@ -1,6 +1,6 @@
 ---
+date: 2021-12-28
 title: "The Xerox Shop of J.P.Nagar"
-# date: FILL-IN
 slug: "the-xerox-shop-of-j-p-nagar"
 tags:
   - "education"

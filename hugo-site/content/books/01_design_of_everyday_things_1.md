@@ -1,6 +1,5 @@
 ---
 title: "Notes from Design of Everyday Thoughts by Don Norman - 1"
-# date: FILL-IN
 slug: "01_design_of_everyday_things_1"
 tags:
   - "book-review"

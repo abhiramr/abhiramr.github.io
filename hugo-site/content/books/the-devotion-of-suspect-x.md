@@ -1,6 +1,5 @@
 ---
 title: "The Devotion of Suspect X"
-# date: FILL-IN
 slug: "the-devotion-of-suspect-x"
 tags:
   - "book-review"

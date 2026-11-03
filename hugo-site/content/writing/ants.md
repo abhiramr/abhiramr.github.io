@@ -1,6 +1,6 @@
 ---
+date: 2020-08-26
 title: "Ants"
-# date: FILL-IN
 slug: "ants"
 tags:
   - "education"

@@ -1,6 +1,5 @@
 ---
 title: "Dumb Witness"
-# date: FILL-IN
 slug: "dumb-witness"
 tags:
   - "book-review"

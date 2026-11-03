@@ -1,0 +1,30 @@
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description | markdownify }}</div>
+  {{- end }}
+</header>
+
+{{- if .Content }}
+<div class="post-content">{{ .Content }}</div>
+{{- end }}
+
+<div class="books-grid">
+  {{- range (.Pages.ByDate.Reverse) }}
+  {{- $cover := partial "book-cover.html" . }}
+  {{- $author := "" }}
+  {{- $am := findRESubmatch `(?i)author\s*[:：]\s*([^_*\n<]+)` .RawContent 1 }}
+  {{- with $am }}{{ $author = trim (index (index . 0) 1) " " }}{{ end }}
+  <a class="shelf-item" href="{{ .Permalink }}" aria-label="{{ .Title }}">
+    {{- if $cover }}
+    <span class="shelf-cover"><img src="{{ $cover }}" alt="{{ .Title }} cover" loading="lazy"></span>
+    {{- else }}
+    <span class="shelf-cover blank"><span>{{ .Title }}</span></span>
+    {{- end }}
+    <span class="shelf-title">{{ .Title }}</span>
+    {{- with $author }}<span class="shelf-author">{{ . }}</span>{{ end }}
+  </a>
+  {{- end }}
+</div>
+{{- end }}

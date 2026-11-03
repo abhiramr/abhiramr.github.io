@@ -1,0 +1,49 @@
+{{- define "main" }}
+
+{{- /* Editorial hero: name, intro, social icons (from homeInfoParams) */ -}}
+{{- partial "home_info.html" . }}
+
+{{- /* Recently read — a shelf of book covers */ -}}
+{{- $books := first 6 (where site.RegularPages "Section" "books").ByDate.Reverse }}
+{{- with $books }}
+<section class="home-section">
+  <div class="home-section-head">
+    <h2>Recently read</h2>
+    <a href="/books/">All books →</a>
+  </div>
+  <div class="shelf">
+    {{- range . }}
+    {{- $cover := partial "book-cover.html" . }}
+    <a class="shelf-item" href="{{ .Permalink }}" aria-label="{{ .Title }}">
+      {{- if $cover }}
+      <span class="shelf-cover"><img src="{{ $cover }}" alt="{{ .Title }} cover" loading="lazy"></span>
+      {{- else }}
+      <span class="shelf-cover blank"><span>{{ .Title }}</span></span>
+      {{- end }}
+      <span class="shelf-title">{{ .Title }}</span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{- /* Latest writing — a compact dated list */ -}}
+{{- $writing := first 6 (where site.RegularPages "Section" "writing").ByDate.Reverse }}
+{{- with $writing }}
+<section class="home-section">
+  <div class="home-section-head">
+    <h2>Latest writing</h2>
+    <a href="/writing/">All writing →</a>
+  </div>
+  <div class="home-list">
+    {{- range . }}
+    <a href="{{ .Permalink }}">
+      <span class="home-list-title">{{ .Title }}</span>
+      <span class="home-list-date">{{ .Date.Format "Jan 2006" }}</span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{- end }}

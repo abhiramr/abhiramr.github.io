@@ -1,6 +1,5 @@
 ---
 title: "Warbreaker"
-# date: FILL-IN
 slug: "warbreaker"
 tags:
   - "book-review"

@@ -1,6 +1,6 @@
 ---
+date: 2021-12-25
 title: "T is for Tripping"
-# date: FILL-IN
 slug: "t-is-for-tripping"
 tags:
   - "a-to-z"

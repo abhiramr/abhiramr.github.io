@@ -1,6 +1,6 @@
 ---
+date: 2019-02-11
 title: "Writing Prompt #1"
-# date: FILL-IN
 slug: "writing-prompt-1"
 tags:
   - "writing"

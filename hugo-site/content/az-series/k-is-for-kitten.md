@@ -1,6 +1,6 @@
 ---
+date: 2019-08-20
 title: "K is for Kitten"
-# date: FILL-IN
 slug: "k-is-for-kitten"
 tags:
   - "a-to-z"

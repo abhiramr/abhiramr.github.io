@@ -1,6 +1,6 @@
 ---
+date: 2021-11-18
 title: "R is for Repeat"
-# date: FILL-IN
 slug: "r-is-for-repeat"
 tags:
   - "a-to-z"

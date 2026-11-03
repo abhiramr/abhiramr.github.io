@@ -1,6 +1,5 @@
 ---
 title: "Flowers for Algernon"
-# date: FILL-IN
 slug: "flowers-for-algernon"
 tags:
   - "book-review"
