@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Git on Abhiram R</title><link>https://abhiramr.com/tags/git/</link><description>Recent content in Git on Abhiram R</description><generator>Hugo -- 0.164.0</generator><language>en-us</language><lastBuildDate>Wed, 29 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/tags/git/index.xml" rel="self" type="application/rss+xml"/><item><title>Focus mode - A "kutty" chrome extension</title><link>https://abhiramr.com/blog/focus-mode-a-kutty-chrome-extension/</link><pubDate>Wed, 29 Jan 2025 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/focus-mode-a-kutty-chrome-extension/</guid><description>&lt;p&gt;By now you&amp;rsquo;ve seen a lot of stuff being built using ChatGPT. A lot, Jerry. A LOT.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Git on Abhiram R</title><link>https://abhiramr.com/tags/git/</link><description>Recent content in Git on Abhiram R</description><generator>Hugo -- 0.169.0</generator><language>en-us</language><lastBuildDate>Wed, 29 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/tags/git/index.xml" rel="self" type="application/rss+xml"/><item><title>Focus mode - A "kutty" chrome extension</title><link>https://abhiramr.com/blog/focus-mode-a-kutty-chrome-extension/</link><pubDate>Wed, 29 Jan 2025 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/focus-mode-a-kutty-chrome-extension/</guid><description>&lt;p&gt;By now you&amp;rsquo;ve seen a lot of stuff being built using ChatGPT. A lot, Jerry. A LOT.&lt;/p&gt;
 &lt;p&gt;I&amp;rsquo;ve built a few apps and extensions as well, but this is the first I&amp;rsquo;m writing about.&lt;/p&gt;
 &lt;p&gt;Over the last 3-4 years, &amp;ldquo;building&amp;rdquo; software on any scale has seen quite a radical shift.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -64,4 +64,18 @@ First let me talk about the assumptions I made about the term Scalability, what 
 &lt;h5 id="how"&gt;How?&lt;/h5&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Scraped this local webpage’s timeline section after hosting it on a local server with a simple Python script using Scrapy and extracted only the timestamps for all the posts and stored it in a CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Parsed this data (a modest dataset of 8500+ entries) and fetched the timestamps taking heed of AM and PM and storing this data in another CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Segregated this data into hourly ranges e.g. 1am-2am, 2am-3am , for all 24 hours and obtain the cumulative count of entries per hour and store this in another final CSV. Surprisingly, MS-Excel was very helpful in this venture.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The CSV from Step 4 served as input to the D3.JS bubble chart script (Courtesy Mike Bostock’s bubble chart template, with some tweaks).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

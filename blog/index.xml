@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Technical Articles on Abhiram R</title><link>https://abhiramr.com/blog/</link><description>Recent content in Technical Articles on Abhiram R</description><generator>Hugo -- 0.164.0</generator><language>en-us</language><lastBuildDate>Fri, 27 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>On evaluating LLMs (WIP)</title><link>https://abhiramr.com/blog/2026-02-27-on-evaluating-llms-wip/</link><pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2026-02-27-on-evaluating-llms-wip/</guid><description>&lt;p&gt;If you&amp;rsquo;ve worked with LLMs for even a short while, by now you&amp;rsquo;re aware of a few things -&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Technical Articles on Abhiram R</title><link>https://abhiramr.com/blog/</link><description>Recent content in Technical Articles on Abhiram R</description><generator>Hugo -- 0.169.0</generator><language>en-us</language><lastBuildDate>Fri, 27 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>On evaluating LLMs (WIP)</title><link>https://abhiramr.com/blog/2026-02-27-on-evaluating-llms-wip/</link><pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2026-02-27-on-evaluating-llms-wip/</guid><description>&lt;p&gt;If you&amp;rsquo;ve worked with LLMs for even a short while, by now you&amp;rsquo;re aware of a few things -&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;LLMs are extremely powerful in generating text and fetching information about a vast variety of topics&lt;/li&gt;
 &lt;li&gt;LLMs can perform computations and help you analyse data if armed with the right tools&lt;/li&gt;
@@ -285,7 +285,34 @@ Then I read it and realized they want the operation in Linked lists.&lt;/p&gt;
 &lt;h3 id="ubuntu"&gt;Ubuntu&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Check your existing version of Python to see if you already have what&amp;rsquo;s required.&lt;/p&gt;</description></item><item><title>F U Python Commands</title><link>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</link><pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</guid><description>&lt;p&gt;The previous post was for commands Unix. This post is about the Python commands I use or Google frequently.&lt;/p&gt;
+&lt;p&gt;Check your existing version of Python to see if you already have what&amp;rsquo;s required.&lt;/p&gt;
+&lt;p&gt;$python &amp;ndash;version&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Open terminal using &lt;code&gt;Ctrl+Alt+T&lt;/code&gt; or searching for “Terminal” from app launcher. Once it opens, run the following command to add the Personal Package Archive (PPA):&lt;/p&gt;
+&lt;p&gt;$sudo add-apt-repository ppa:jonathonf/python-3.6&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Update packages and install Python 3.6 using the following commands:&lt;/p&gt;
+&lt;p&gt;$sudo apt-get update
+$sudo apt-get install python3.6
+$sudo apt-get install python3-pip
+$sudo apt-get install python3.6-dev&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Install virtualenv:&lt;/p&gt;
+&lt;p&gt;$sudo apt-get install virtualenv&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Create a new virtual environment and activate it:&lt;/p&gt;
+&lt;p&gt;$cd ~
+$mkdir twisted_workshop
+$cd twisted_wokshop
+$virtualenv -p python3.6 venv
+$source venv/bin/activate
+$pip install twisted (For the Twisted Workshop)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>F U Python Commands</title><link>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</link><pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</guid><description>&lt;p&gt;The previous post was for commands Unix. This post is about the Python commands I use or Google frequently.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;To find the absolute path of the directory of the current file being executed -&lt;/p&gt;
@@ -305,7 +332,9 @@ copyfile(src, dst)&lt;/p&gt;
 &lt;li&gt;
 &lt;p&gt;To copy a file or directory from source to destination (using shutil)-&lt;/p&gt;
 &lt;p&gt;from shutil import copy
-copy(src, dst)&lt;/p&gt;</description></item><item><title>Unix Commands I Use</title><link>https://abhiramr.com/blog/2018/12/24/unix-commands-i-use/</link><pubDate>Mon, 24 Dec 2018 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2018/12/24/unix-commands-i-use/</guid><description>&lt;p&gt;I keep Googling commands for some of these situations regularly -&lt;/p&gt;
+copy(src, dst)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Unix Commands I Use</title><link>https://abhiramr.com/blog/2018/12/24/unix-commands-i-use/</link><pubDate>Mon, 24 Dec 2018 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2018/12/24/unix-commands-i-use/</guid><description>&lt;p&gt;I keep Googling commands for some of these situations regularly -&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;&lt;strong&gt;General -&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;1) To find files one level below your current directory -&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;I was trying to find which repos in my set of folders have a setup.py file. So, this is what I&amp;rsquo;d use.&lt;/p&gt;
@@ -347,4 +376,18 @@ return naturaltime&lt;/p&gt;
 &lt;h5 id="how"&gt;How?&lt;/h5&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Scraped this local webpage’s timeline section after hosting it on a local server with a simple Python script using Scrapy and extracted only the timestamps for all the posts and stored it in a CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Parsed this data (a modest dataset of 8500+ entries) and fetched the timestamps taking heed of AM and PM and storing this data in another CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Segregated this data into hourly ranges e.g. 1am-2am, 2am-3am , for all 24 hours and obtain the cumulative count of entries per hour and store this in another final CSV. Surprisingly, MS-Excel was very helpful in this venture.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The CSV from Step 4 served as input to the D3.JS bubble chart script (Courtesy Mike Bostock’s bubble chart template, with some tweaks).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

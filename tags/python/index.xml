@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Python on Abhiram R</title><link>https://abhiramr.com/tags/python/</link><description>Recent content in Python on Abhiram R</description><generator>Hugo -- 0.164.0</generator><language>en-us</language><lastBuildDate>Mon, 17 Feb 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/tags/python/index.xml" rel="self" type="application/rss+xml"/><item><title>Alias Creation in Windows Using Python</title><link>https://abhiramr.com/blog/alias-creation-in-windows-using-python/</link><pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/alias-creation-in-windows-using-python/</guid><description>&lt;p&gt;One thing I&amp;rsquo;ve missed in Windows post my switch from Linux is the ability to create aliases for commands.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Python on Abhiram R</title><link>https://abhiramr.com/tags/python/</link><description>Recent content in Python on Abhiram R</description><generator>Hugo -- 0.169.0</generator><language>en-us</language><lastBuildDate>Mon, 17 Feb 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://abhiramr.com/tags/python/index.xml" rel="self" type="application/rss+xml"/><item><title>Alias Creation in Windows Using Python</title><link>https://abhiramr.com/blog/alias-creation-in-windows-using-python/</link><pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/alias-creation-in-windows-using-python/</guid><description>&lt;p&gt;One thing I&amp;rsquo;ve missed in Windows post my switch from Linux is the ability to create aliases for commands.&lt;/p&gt;
 &lt;p&gt;In Linux, you can create an alias for a command by adding the following line to your &lt;code&gt;.bashrc&lt;/code&gt; or &lt;code&gt;.bash_profile&lt;/code&gt; file -&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;alias &lt;span style="color:#79c0ff"&gt;ll&lt;/span&gt;&lt;span style="color:#ff7b72;font-weight:bold"&gt;=&lt;/span&gt;&lt;span style="color:#a5d6ff"&gt;&amp;#39;ls -l&amp;#39;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;This would allow you to use &lt;code&gt;ll&lt;/code&gt; instead of &lt;code&gt;ls -l&lt;/code&gt; in your terminal.&lt;/p&gt;
@@ -128,7 +128,7 @@ Then I read it and realized they want the operation in Linked lists.&lt;/p&gt;
 &lt;li&gt;&lt;a href="https://podcasts.adorilabs.com/s/e?eid=IF1t1lT51tJYXuMt"&gt;The Forgotten Heritage of the Deccan&lt;/a&gt; by &lt;a href="https://twitter.com/SandalBurn"&gt;Karthik Malli&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
-&lt;h2 id="people"&gt;&lt;em&gt;People&amp;rsquo;s Choice&lt;/em&gt;&lt;/h2&gt;
+&lt;h2 id="peoples-choice"&gt;&lt;em&gt;People&amp;rsquo;s Choice&lt;/em&gt;&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.stitcher.com/podcast/indus-vox/simblified-2"&gt; Simblified &lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.stitcher.com/podcast/indus-vox/the-pragati-podcast"&gt; The Pragati Podcast &lt;/a&gt;&lt;/li&gt;
@@ -142,7 +142,34 @@ Then I read it and realized they want the operation in Linked lists.&lt;/p&gt;
 &lt;h3 id="ubuntu"&gt;Ubuntu&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Check your existing version of Python to see if you already have what&amp;rsquo;s required.&lt;/p&gt;</description></item><item><title>F U Python Commands</title><link>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</link><pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</guid><description>&lt;p&gt;The previous post was for commands Unix. This post is about the Python commands I use or Google frequently.&lt;/p&gt;
+&lt;p&gt;Check your existing version of Python to see if you already have what&amp;rsquo;s required.&lt;/p&gt;
+&lt;p&gt;$python &amp;ndash;version&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Open terminal using &lt;code&gt;Ctrl+Alt+T&lt;/code&gt; or searching for “Terminal” from app launcher. Once it opens, run the following command to add the Personal Package Archive (PPA):&lt;/p&gt;
+&lt;p&gt;$sudo add-apt-repository ppa:jonathonf/python-3.6&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Update packages and install Python 3.6 using the following commands:&lt;/p&gt;
+&lt;p&gt;$sudo apt-get update
+$sudo apt-get install python3.6
+$sudo apt-get install python3-pip
+$sudo apt-get install python3.6-dev&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Install virtualenv:&lt;/p&gt;
+&lt;p&gt;$sudo apt-get install virtualenv&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Create a new virtual environment and activate it:&lt;/p&gt;
+&lt;p&gt;$cd ~
+$mkdir twisted_workshop
+$cd twisted_wokshop
+$virtualenv -p python3.6 venv
+$source venv/bin/activate
+$pip install twisted (For the Twisted Workshop)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>F U Python Commands</title><link>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</link><pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2019/01/09/f-u-python-commands/</guid><description>&lt;p&gt;The previous post was for commands Unix. This post is about the Python commands I use or Google frequently.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;To find the absolute path of the directory of the current file being executed -&lt;/p&gt;
@@ -162,7 +189,9 @@ copyfile(src, dst)&lt;/p&gt;
 &lt;li&gt;
 &lt;p&gt;To copy a file or directory from source to destination (using shutil)-&lt;/p&gt;
 &lt;p&gt;from shutil import copy
-copy(src, dst)&lt;/p&gt;</description></item><item><title>Django Filter To Shorten Naturaltime</title><link>https://abhiramr.com/blog/2018/06/26/django-filter-to-shorten-naturaltime/</link><pubDate>Tue, 26 Jun 2018 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2018/06/26/django-filter-to-shorten-naturaltime/</guid><description>&lt;ul&gt;
+copy(src, dst)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Django Filter To Shorten Naturaltime</title><link>https://abhiramr.com/blog/2018/06/26/django-filter-to-shorten-naturaltime/</link><pubDate>Tue, 26 Jun 2018 00:00:00 +0000</pubDate><guid>https://abhiramr.com/blog/2018/06/26/django-filter-to-shorten-naturaltime/</guid><description>&lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;This is a filter snippet to shorten the natural time value obtained using naturaltime function from humanize.&lt;/p&gt;
 &lt;p&gt;#In templatetag file , say file_tags.py
@@ -189,4 +218,18 @@ return naturaltime&lt;/p&gt;
 &lt;h5 id="how"&gt;How?&lt;/h5&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Downloaded my entire Facebook data - This can be done using the Facebook APIs or using the less painful way — requesting for a copy of your Facebook data as a zip file from your Settings panel.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Scraped this local webpage’s timeline section after hosting it on a local server with a simple Python script using Scrapy and extracted only the timestamps for all the posts and stored it in a CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Parsed this data (a modest dataset of 8500+ entries) and fetched the timestamps taking heed of AM and PM and storing this data in another CSV.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Segregated this data into hourly ranges e.g. 1am-2am, 2am-3am , for all 24 hours and obtain the cumulative count of entries per hour and store this in another final CSV. Surprisingly, MS-Excel was very helpful in this venture.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The CSV from Step 4 served as input to the D3.JS bubble chart script (Courtesy Mike Bostock’s bubble chart template, with some tweaks).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
