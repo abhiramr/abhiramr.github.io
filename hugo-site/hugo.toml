@@ -76,6 +76,10 @@ mainSections = ["books", "writing", "az-series", "movies", "misc"]
     url = "/misc/"
     weight = 6
   [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 7
+  [[menu.main]]
     name = "Technical ↗"
     url = "https://everythingpython.in/blog"
     weight = 8

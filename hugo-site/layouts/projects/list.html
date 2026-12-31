@@ -1,0 +1,27 @@
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description | markdownify }}</div>
+  {{- end }}
+</header>
+
+{{- if .Content }}
+<div class="post-content">{{ .Content }}</div>
+{{- end }}
+
+{{- /* Projects live in the front matter of content/projects/_index.md, newest first.
+       Set retired: true (and drop url) for ones that are no longer online. */ -}}
+<div class="projects-grid">
+  {{- range .Params.projects }}
+  <article class="project{{ if .retired }} retired{{ end }}">
+    <div class="project-shot"><img src="{{ .image }}" alt="" width="960" height="600" loading="lazy"></div>
+    <p class="project-meta">{{ .kind }} · {{ .date }}{{ if .retired }} · Retired{{ end }}</p>
+    <h2>
+      {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end -}}
+    </h2>
+    <p class="project-summary">{{ .summary }}</p>
+  </article>
+  {{- end }}
+</div>
+{{- end }}
