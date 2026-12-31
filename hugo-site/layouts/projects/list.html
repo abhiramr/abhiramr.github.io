@@ -11,16 +11,21 @@
 {{- end }}
 
 {{- /* Projects live in the front matter of content/projects/_index.md, newest first.
-       Set retired: true (and drop url) for ones that are no longer online. */ -}}
+       Set retired: true (and drop url) for ones that are no longer online,
+       and active: true on the most active one to feature it at the top. */ -}}
+{{- $active := where .Params.projects "active" true }}
+{{- $rest := where .Params.projects "active" "ne" true }}
 <div class="projects-grid">
-  {{- range .Params.projects }}
-  <article class="project{{ if .retired }} retired{{ end }}">
+  {{- range $active | append $rest }}
+  <article class="project{{ if .retired }} retired{{ end }}{{ if .active }} active{{ end }}">
     <div class="project-shot"><img src="{{ .image }}" alt="" width="960" height="600" loading="lazy"></div>
-    <p class="project-meta">{{ .kind }} · {{ .date }}{{ if .retired }} · Retired{{ end }}</p>
+    <div class="project-body">
+    <p class="project-meta">{{ if .active }}<span class="project-badge">Most active</span>{{ end }}{{ .kind }} · {{ .date }}{{ if .retired }} · Retired{{ end }}</p>
     <h2>
       {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end -}}
     </h2>
     <p class="project-summary">{{ .summary }}</p>
+    </div>
   </article>
   {{- end }}
 </div>

@@ -23,6 +23,7 @@ projects:
   - name: "Metro Thogoli"
     kind: "Tool"
     date: "Sep 2026"
+    active: true
     url: "https://www.metrothogoli.com/"
     image: "/img/projects/metro-thogoli.webp"
     summary: "Namma Metro routes, fares, distances and approximate travel times from station to station, without the ads. “Thogoli” is Kannada for “please take”."

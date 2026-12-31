@@ -354,6 +354,30 @@ code, pre, kbd {
     color: var(--primary);
 }
 
+/* The most active project spans the full row, screenshot beside text */
+.project.active {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 28px;
+    align-items: center;
+    padding-bottom: 44px;
+    border-bottom: 1px solid var(--border);
+}
+
+.project.active .project-meta { margin-top: 0; }
+.project.active h2 { font-size: 30px; }
+
+.project-badge {
+    display: table;
+    margin-bottom: 10px;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
 /* Stretch the link so the whole card is clickable */
 .project h2 a::after { content: ''; position: absolute; inset: 0; }
 .project:hover h2 a { color: var(--accent); }
@@ -744,6 +768,8 @@ code, pre, kbd {
     .first-entry .entry-content { font-size: 18px; }
     .post-title { font-size: 32px; }
     .page-header h1 { font-size: 32px; }
+    .project.active { grid-template-columns: 1fr; gap: 16px; padding-bottom: 36px; }
+    .project.active h2 { font-size: 26px; }
     .shelf { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 20px 16px; }
     .books-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 24px 16px; }
 }
