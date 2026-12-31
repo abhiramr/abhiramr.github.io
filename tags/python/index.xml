@@ -71,7 +71,7 @@ Then I read it and realized they want the operation in Linked lists.&lt;/p>
 &lt;hr>
 &lt;p>&lt;strong>Increase width of columns displayed in Jupyter Notebooks&lt;/strong> - This is possibly one of my most used commands for every notebook that involves dataframes.&lt;/p>
 &lt;blockquote>
-&lt;p>&lt;code>pd.set_option('display.max_colwidth',400)&lt;/code>&lt;/p>&lt;/blockquote></description></item><item><title>Podcasts I like</title><link>https://abhiramr.com/misc/2019-07-08-podcasts-i-like/</link><pubDate>Mon, 08 Jul 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/misc/2019-07-08-podcasts-i-like/</guid><description>&lt;h2 id="my-current-regulars">&lt;em>My current regulars&lt;/em>&lt;/h2>
+&lt;p>&lt;code>pd.set_option('display.max_colwidth',400)&lt;/code>&lt;/p>&lt;/blockquote></description></item><item><title>Podcasts I like</title><link>https://abhiramr.com/archived/2019-07-08-podcasts-i-like/</link><pubDate>Mon, 08 Jul 2019 00:00:00 +0000</pubDate><guid>https://abhiramr.com/archived/2019-07-08-podcasts-i-like/</guid><description>&lt;h2 id="my-current-regulars">&lt;em>My current regulars&lt;/em>&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://www.stitcher.com/podcast/parcast/mythology"> Mythology by Parcast &lt;/a>&lt;/li>
 &lt;li>&lt;a href="https://www.stitcher.com/podcast/rationally-speaking"> Rationally speaking with Julia Galef &lt;/a>&lt;/li>
