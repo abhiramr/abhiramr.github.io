@@ -517,6 +517,13 @@ code, pre, kbd {
     margin: 0;
 }
 
+.subtimeline-body p:not(.timeline-meta) + p { margin-top: 10px; }
+
+.subtimeline-body .timeline-meta {
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
 /* Tech-stack chips — quiet, reference-only, no color coding */
 .stack {
     display: flex;
