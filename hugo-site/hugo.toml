@@ -7,7 +7,7 @@ languageCode = "en-us"
 
 # Tech posts live on everythingpython.in now; "blog" is kept but hidden
 # (reachable by direct URL, off the homepage and nav).
-mainSections = ["books", "writing", "az-series", "movies", "misc"]
+mainSections = ["books", "writing", "movies"]
 
 [pagination]
   pagerSize = 20
@@ -48,45 +48,33 @@ mainSections = ["books", "writing", "az-series", "movies", "misc"]
 
 [menu]
   [[menu.main]]
-    name = "About"
+    name = "About Me"
     url = "/about/"
-    weight = 0
-  [[menu.main]]
-    name = "Books"
-    url = "/books/"
     weight = 1
-  [[menu.main]]
-    name = "Writing"
-    url = "/writing/"
-    weight = 2
-  [[menu.main]]
-    name = "Archived Diary"
-    url = "/archived-diary/"
-    weight = 3
-  [[menu.main]]
-    name = "A–Z Series"
-    url = "/az-series/"
-    weight = 4
-  [[menu.main]]
-    name = "Movies"
-    url = "/movies/"
-    weight = 5
-  [[menu.main]]
-    name = "Misc"
-    url = "/misc/"
-    weight = 6
   [[menu.main]]
     name = "Projects"
     url = "/projects/"
-    weight = 7
+    weight = 2
   [[menu.main]]
-    name = "Technical ↗"
+    name = "Technical"
     url = "https://everythingpython.in/blog"
-    weight = 8
+    weight = 3
+  [[menu.main]]
+    name = "Writing"
+    url = "/writing/"
+    weight = 4
+  [[menu.main]]
+    name = "Books"
+    url = "/books/"
+    weight = 5
+  [[menu.main]]
+    name = "Archived"
+    url = "/archived/"
+    weight = 6
   [[menu.main]]
     name = "Tags"
     url = "/tags/"
-    weight = 9
+    weight = 7
 
 [taxonomies]
   tag = "tags"

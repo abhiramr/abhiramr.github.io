@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "About Me"
 description: "15 years across integration engineering, cloud infra, application development, data and ML engineering, and now agentic AI security."
 ---
 
