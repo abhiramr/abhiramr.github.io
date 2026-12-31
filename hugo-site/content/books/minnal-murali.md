@@ -6,6 +6,8 @@ tags:
   - "malayalam"
   - "movie-review"
 draft: false
+aliases:
+  - "/movies/minnal-murali/"
 ---
 
 [![](https://abhiwrites.com/wp-content/uploads/2021/12/untitled-picture.png?w=703)](https://abhiwrites.com/wp-content/uploads/2021/12/untitled-picture.png)

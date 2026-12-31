@@ -34,20 +34,8 @@ collections:
       - { label: "Body", name: "body", widget: "markdown" }
 
   - name: "books"
-    label: "Books"
+    label: "Books and Movies"
     folder: "hugo-site/content/books"
-    create: true
-    slug: "{{slug}}"
-    fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", required: false }
-      - { label: "Tags", name: "tags", widget: "list", required: false }
-      - { label: "Draft", name: "draft", widget: "boolean", default: false }
-      - { label: "Body", name: "body", widget: "markdown" }
-
-  - name: "movies"
-    label: "Movies"
-    folder: "hugo-site/content/movies"
     create: true
     slug: "{{slug}}"
     fields:

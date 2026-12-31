@@ -7,7 +7,7 @@ languageCode = "en-us"
 
 # Tech posts live on everythingpython.in now; "blog" is kept but hidden
 # (reachable by direct URL, off the homepage and nav).
-mainSections = ["books", "writing", "movies"]
+mainSections = ["books", "writing"]
 
 [pagination]
   pagerSize = 20
@@ -64,7 +64,7 @@ mainSections = ["books", "writing", "movies"]
     url = "/writing/"
     weight = 4
   [[menu.main]]
-    name = "Books"
+    name = "Books and Movies"
     url = "/books/"
     weight = 5
   [[menu.main]]

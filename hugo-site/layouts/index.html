@@ -3,13 +3,15 @@
 {{- /* Editorial hero: name, intro, social icons (from homeInfoParams) */ -}}
 {{- partial "home_info.html" . }}
 
-{{- /* Recently read — a shelf of book covers */ -}}
-{{- $books := first 6 (where site.RegularPages "Section" "books").ByDate.Reverse }}
+{{- /* Recently read — a shelf of book covers (movie reviews share the section) */ -}}
+{{- $books := where site.RegularPages "Section" "books" }}
+{{- $books = $books | complement (where $books "Params.tags" "intersect" (slice "movie-review")) }}
+{{- $books = first 6 $books.ByDate.Reverse }}
 {{- with $books }}
 <section class="home-section">
   <div class="home-section-head">
     <h2>Recently read</h2>
-    <a href="/books/">All books →</a>
+    <a href="/books/">Books and movies →</a>
   </div>
   <div class="shelf">
     {{- range . }}

@@ -7,9 +7,11 @@ tags:
   - "movie-review"
   - "thriller"
 draft: false
+aliases:
+  - "/movies/vikrammmm-2022/"
 ---
 
-[![](https://abhiwrites.com/wp-content/uploads/2022/06/1279698-vikram.webp?w=1000)](https://abhiwrites.com/wp-content/uploads/2022/06/1279698-vikram.webp)
+![Vikram poster](/img/movies/vikram.webp)
 
 Last Saturday, I found myself free enough to accompany a couple of friends to watch Lokesh Kanagaraj & Kamal Hassan's latest action-thriller and by now, a blockbuster - Vikram. While I wasn't very active on social media to know much of the details around the movie (and not knowing particularly One of the details made it so much more enjoyable a watch for me). People _had_ told me one thing though - that Kaithi, also directed by Lokesh had something to do with Vikram, so it was fortuitous that I had only watched it recently and the details were still fresh in my mind.
 

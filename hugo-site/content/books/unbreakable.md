@@ -6,6 +6,8 @@ tags:
   - "horror"
   - "movie-review"
 draft: false
+aliases:
+  - "/movies/unbreakable/"
 ---
 
 I don't watch many movies at home because I lack the patience and 20 minute "A Bit of Fry and Laurie" episodes are so much more fun. But I had some extra time on my hands today and a little more resilience, so I watched -

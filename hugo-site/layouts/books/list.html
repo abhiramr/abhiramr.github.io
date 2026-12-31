@@ -10,8 +10,13 @@
 <div class="post-content">{{ .Content }}</div>
 {{- end }}
 
+{{- /* Posts tagged movie-review go under Movies, everything else under Books */ -}}
+{{- $movies := where .Pages "Params.tags" "intersect" (slice "movie-review") }}
+{{- $books := .Pages | complement $movies }}
+
+<h2 class="group-heading" id="books">Books</h2>
 <div class="books-grid">
-  {{- range (.Pages.ByDate.Reverse) }}
+  {{- range $books.ByDate.Reverse }}
   {{- $cover := partial "book-cover.html" . }}
   {{- $author := "" }}
   {{- $am := findRESubmatch `(?i)author\s*[:：]\s*([^_*\n<]+)` .RawContent 1 }}
@@ -27,4 +32,21 @@
   </a>
   {{- end }}
 </div>
+
+{{- with $movies }}
+<h2 class="group-heading" id="movies">Movies</h2>
+<div class="movies-grid">
+  {{- range .ByDate.Reverse }}
+  {{- $still := partial "book-cover.html" . }}
+  <a class="shelf-item" href="{{ .Permalink }}" aria-label="{{ .Title }}">
+    {{- if hasPrefix $still "/" }}
+    <span class="shelf-cover"><img src="{{ $still }}" alt="" loading="lazy"></span>
+    {{- else }}
+    <span class="shelf-cover blank"><span>{{ .Title }}</span></span>
+    {{- end }}
+    <span class="shelf-title">{{ .Title }}</span>
+  </a>
+  {{- end }}
+</div>
+{{- end }}
 {{- end }}

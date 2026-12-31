@@ -307,7 +307,28 @@ code, pre, kbd {
     margin-top: 32px;
 }
 
-.books-grid .shelf-title { font-size: 16px; }
+.group-heading {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: var(--primary);
+    margin-top: 40px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+    gap: 30px 22px;
+    margin-top: 32px;
+}
+
+.movies-grid .shelf-cover { aspect-ratio: 16 / 9; }
+.books-grid + .group-heading { margin-top: 64px; }
+
+.books-grid .shelf-title,
+.movies-grid .shelf-title { font-size: 16px; }
 .books-grid .shelf-author { font-size: 13px; color: var(--secondary); margin-top: 1px; }
 
 /* ============================================================
@@ -486,7 +507,7 @@ code, pre, kbd {
     color: var(--primary);
 }
 
-.subtimeline-item:last-child .subtimeline-body h4 { color: var(--accent); }
+.subtimeline-marker.current + .subtimeline-body h4 { color: var(--accent); }
 
 .subtimeline-body p {
     font-size: 15.5px;
