@@ -17,9 +17,9 @@ projects:
   - name: "ECI Lookup"
     kind: "Tool"
     date: "Oct 2026"
-    retired: true
+    url: "https://eci-lookup.vercel.app/"
     image: "/img/projects/eci-lookup.webp"
-    summary: "A quick way for voters in Bengaluru to check they were on the electoral roll using their voter ID number. I retired it after it had helped about 13,000 people."
+    summary: "A quick way for voters in Bengaluru and Mysuru to check they're on the electoral roll using their voter ID number. It has helped about 13,000 people so far."
   - name: "Metro Thogoli"
     kind: "Tool"
     date: "Sep 2026"
